@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "app": "Deal Analyzer Suite",
+  "verifiedAt": "2026-12-09T17:55-05:00",
+  "listings": [
+    {
+      "store": "app-store",
+      "title": "Deal Analyzer Suite",
+      "url": "https://apps.apple.com/us/app/deal-analyzer-suite/id6790182110",
+      "country": "US",
+      "locale": "en-US",
+      "appId": "6790182110",
+      "bundleId": "com.theitalians.dealanalyzer",
+      "version": "1.2.0",
+      "placements": [
+        {
+          "slot": "app-icon",
+          "label": "Store icon",
+          "evidence": "Public App Store product page",
+          "assets": [
+            {
+              "position": 1,
+              "file": "app-store/en-US/app-icon/01.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/2f/91/672f9106-6495-7252-4430-06f974aeadf2/Placeholder.mill/1024x1024Icon.ApSiOS01.png",
+              "sha256": "fa9483e0cbb4730285e4f42e71cd2acb7267de7c826fae1486e030622da01d95",
+              "width": 1024,
+              "height": 1024
+            }
+          ]
+        },
+        {
+          "slot": "product-page-header",
+          "label": "Featured product page header",
+          "evidence": "Public App Store product page",
+          "assets": [
+            {
+              "position": 1,
+              "file": "app-store/en-US/product-page-header/01.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/9sUwizP06E2_0GWkzubILw/3840x1646sr.png",
+              "sha256": "f245270ee5008fe4cce2883eb389781abbdda39d393a72b0b404bfd94b6be59c",
+              "width": 3840,
+              "height": 1646
+            }
+          ]
+        },
+        {
+          "slot": "share-preview",
+          "label": "Link preview image",
+          "evidence": "Public App Store Open Graph metadata",
+          "assets": [
+            {
+              "position": 1,
+              "file": "app-store/en-US/share-preview/01.jpg",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/2f/91/672f9106-6495-7252-4430-06f974aeadf2/Placeholder.mill/1200x630wa.jpg",
+              "sha256": "dcfa984f82bcd5f0b908f92342cfc44ab92c552bc77b50a1e945c174573627cc",
+              "width": 1200,
+              "height": 630
+            }
+          ]
+        },
+        {
+          "slot": "APP_IPHONE_67",
+          "label": "iPhone 6.7/6.9-inch screenshots",
+          "evidence": "App Store Connect released iOS version and public gallery when displayed",
+          "assets": [
+            {
+              "position": 1,
+              "file": "app-store/en-US/APP_IPHONE_67/01.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a5/83/6b/a5836bae-c630-d9ac-d3ea-1535781bfb7d/01-analyze-every-deal.png/1290x2796bb.png",
+              "sha256": "dd24d2ea1813094ce0d5dd7e836cb5a4c66c029c9c65b5970dff70985628d7ee",
+              "width": 1290,
+              "height": 2796,
+              "storefrontId": "PurpleSource211/v4/a5/83/6b/a5836bae-c630-d9ac-d3ea-1535781bfb7d/01-analyze-every-deal.png"
+            },
+            {
+              "position": 2,
+              "file": "app-store/en-US/APP_IPHONE_67/02.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1a/d1/35/1ad135f9-ceff-6640-9172-46c8e511db86/02-compare-the-tradeoffs.png/1290x2796bb.png",
+              "sha256": "215be888be238dc701276eb001761304c6b5008f5ce2bb77f49a792c07cc4189",
+              "width": 1290,
+              "height": 2796,
+              "storefrontId": "PurpleSource211/v4/1a/d1/35/1ad135f9-ceff-6640-9172-46c8e511db86/02-compare-the-tradeoffs.png"
+            },
+            {
+              "position": 3,
+              "file": "app-store/en-US/APP_IPHONE_67/03.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/96/bd/1996bdf3-75ed-ceb4-b37b-9ec055e46464/03-see-property-taxes-up-front.png/1290x2796bb.png",
+              "sha256": "b9ba5644c215f6077186d4c60bd4d3877fbcae6fd836d6225cbe7ba9c298b50a",
+              "width": 1290,
+              "height": 2796,
+              "storefrontId": "PurpleSource221/v4/19/96/bd/1996bdf3-75ed-ceb4-b37b-9ec055e46464/03-see-property-taxes-up-front.png"
+            },
+            {
+              "position": 4,
+              "file": "app-store/en-US/APP_IPHONE_67/04.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/95/68/e4/9568e49a-a337-c903-42e5-a1b69b65929f/04-research-the-whole-property.png/1290x2796bb.png",
+              "sha256": "884e6ae9d592e1c35a8e06dfeafcd19618309101c323e09a8b2b9df53dcd3924",
+              "width": 1290,
+              "height": 2796,
+              "storefrontId": "PurpleSource221/v4/95/68/e4/9568e49a-a337-c903-42e5-a1b69b65929f/04-research-the-whole-property.png"
+            },
+            {
+              "position": 5,
+              "file": "app-store/en-US/APP_IPHONE_67/05.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/46/67/68/46676872-e026-4b8d-f446-6be956a81101/05-brand-every-report.png/1290x2796bb.png",
+              "sha256": "02596713d78210911917cb3c138f33eecb249843e79881211baeaa52bd9b557e",
+              "width": 1290,
+              "height": 2796,
+              "storefrontId": "PurpleSource221/v4/46/67/68/46676872-e026-4b8d-f446-6be956a81101/05-brand-every-report.png"
+            }
+          ]
+        },
+        {
+          "slot": "APP_IPAD_PRO_3GEN_129",
+          "label": "iPad 13-inch display screenshots",
+          "evidence": "App Store Connect released iOS version and public gallery when displayed",
+          "assets": [
+            {
+              "position": 1,
+              "file": "app-store/en-US/APP_IPAD_PRO_3GEN_129/01.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/76/97/36/76973609-06eb-feda-4172-f73ecd5db0b3/01-analyze-every-deal-ipad.png/2048x2732bb.png",
+              "sha256": "1556ffbd82f46dc068d71c47b0ecd6aeb8e2642907ad6d15239ade53debe038b",
+              "width": 2048,
+              "height": 2732,
+              "storefrontId": "PurpleSource211/v4/76/97/36/76973609-06eb-feda-4172-f73ecd5db0b3/01-analyze-every-deal-ipad.png"
+            },
+            {
+              "position": 2,
+              "file": "app-store/en-US/APP_IPAD_PRO_3GEN_129/02.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/fa/33/78fa33ec-a9f4-0fda-6903-3bfabe904552/02-research-the-whole-property-ipad.png/2048x2732bb.png",
+              "sha256": "5be9dd4b0f6f4749af424327bd33e9485cce85da99a369323de028e19239c398",
+              "width": 2048,
+              "height": 2732,
+              "storefrontId": "PurpleSource211/v4/78/fa/33/78fa33ec-a9f4-0fda-6903-3bfabe904552/02-research-the-whole-property-ipad.png"
+            },
+            {
+              "position": 3,
+              "file": "app-store/en-US/APP_IPAD_PRO_3GEN_129/03.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/03/3a/ab/033aab35-b82d-6122-6f64-4f1e93363c1a/03-brand-every-report-ipad.png/2048x2732bb.png",
+              "sha256": "1f9c8ad9ef6546f6d938b022c96d443c07dd131a48ba99612053485df2a44185",
+              "width": 2048,
+              "height": 2732,
+              "storefrontId": "PurpleSource211/v4/03/3a/ab/033aab35-b82d-6122-6f64-4f1e93363c1a/03-brand-every-report-ipad.png"
+            }
+          ]
+        }
+      ],
+      "emptyScreenshotSlots": [
+        "APP_IPHONE_65"
+      ],
+      "webGalleryOrder": [
+        {
+          "device": "iPhone",
+          "files": [
+            "app-store/en-US/APP_IPHONE_67/01.png",
+            "app-store/en-US/APP_IPHONE_67/02.png",
+            "app-store/en-US/APP_IPHONE_67/03.png",
+            "app-store/en-US/APP_IPHONE_67/04.png",
+            "app-store/en-US/APP_IPHONE_67/05.png"
+          ]
+        },
+        {
+          "device": "iPad",
+          "files": [
+            "app-store/en-US/APP_IPAD_PRO_3GEN_129/01.png",
+            "app-store/en-US/APP_IPAD_PRO_3GEN_129/02.png",
+            "app-store/en-US/APP_IPAD_PRO_3GEN_129/03.png"
+          ]
+        }
+      ],
+      "appPreviewVideoCount": 0
+    },
+    {
+      "store": "google-play",
+      "title": "Deal Analyzer",
+      "url": "https://play.google.com/store/apps/details?id=com.theitalians.dealanalyzer&hl=en_US&gl=US",
+      "country": "US",
+      "locale": "en-US",
+      "packageName": "com.theitalians.dealanalyzer",
+      "releaseName": "10 (1.2.1)",
+      "versionCodes": [
+        10
+      ],
+      "placements": [
+        {
+          "slot": "icon",
+          "label": "Store listing icon",
+          "evidence": "Public Play listing and matching Publisher asset",
+          "assets": [
+            {
+              "position": 1,
+              "file": "google-play/en-US/icon/01.png",
+              "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphazo7g-a2hLZ6WHgnNsQmUkmVUiAGRhmrz8rNKpaEG6l5CFrd9AC48OfaU0i6Txx-k9ksp_BTd09uVHGWtcy6Cqz_7QyxQ=s0",
+              "sha256": "f90d76b673e3fcae1ac5b6d9c8db3721a358b893a7816418e013bee565819cf2",
+              "width": 512,
+              "height": 512
+            }
+          ]
+        },
+        {
+          "slot": "featureGraphic",
+          "label": "Feature graphic",
+          "evidence": "Public Play listing and matching Publisher asset",
+          "assets": [
+            {
+              "position": 1,
+              "file": "google-play/en-US/featureGraphic/01.png",
+              "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbeoFVJzkyAFogTqlxXT-oeNQw9FMxwTkifC2jXM5_cpaxJ5UAwf2i0tNqkeFCEbde5SPdVLRUIDrKn7NM2LLpOAzICDuw=s0",
+              "sha256": "0a7d7e26ea3912c868caada0206fe3f7b0492f56800f5b3eb7e95761d00e3cca",
+              "width": 1024,
+              "height": 500
+            }
+          ]
+        },
+        {
+          "slot": "phoneScreenshots",
+          "label": "Phone screenshots",
+          "evidence": "Public Play gallery and matching Android Publisher placement",
+          "assets": [
+            {
+              "position": 1,
+              "file": "google-play/en-US/phoneScreenshots/01.png",
+              "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZwafhdFw2-tvtW1j9SK_0Zh0z7h3639U6RXof2SiJMZy-GSOIYJk6dLLwIhWAcrp7OQFgU_n5DZ5PuRYkwInSAF8CkVsE=s0",
+              "sha256": "21b6d1f06fe0da22992c9ec602973fdc9fca84484eccfa1db167854cd3726fc0",
+              "width": 1080,
+              "height": 1920
+            },
+            {
+              "position": 2,
+              "file": "google-play/en-US/phoneScreenshots/02.png",
+              "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZEHKPwTd9DKQRj2MAZf5yPPWSI-evRo0T8L5RQ6QbqStHGxRSRP-vK_bMHBAXFQ6NAZaOTfJvFzwVZCXYbI6WD5niKc4yh=s0",
+              "sha256": "58d8a3456e39d56061d3a107e54faacafffa860055d834f8cf011ca2d42f5a0d",
+              "width": 1080,
+              "height": 1920
+            },
+            {
+              "position": 3,
+              "file": "google-play/en-US/phoneScreenshots/03.png",
+              "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZ0YqxB0Rt778wBLbClNTDgA_8WYY70_u0FbxAEGE97KRs03i7y4cFlzbdXXxxcMcAYloyBQB5xmSq8xbpyBnP1XOyqkA=s0",
+              "sha256": "ef823e72761c269d3675b3935bd535da966b3085ec32406517fcab0d3c8b134d",
+              "width": 1080,
+              "height": 1920
+            },
+            {
+              "position": 4,
+              "file": "google-play/en-US/phoneScreenshots/04.png",
+              "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphb-qNXlE-LaSEpRrVxbARDlVvg9-mo6S5C9TxXr57yBP_oRCCMhGmJ1JnIb4Uq-VBDN8JR1zYE1CFEcYWJQdNWGUP61bg=s0",
+              "sha256": "b2f8ea8f940de54889b574f90a9d4293d252433b2d2fde80907823bd2b7fdab7",
+              "width": 1080,
+              "height": 1920
+            },
+            {
+              "position": 5,
+              "file": "google-play/en-US/phoneScreenshots/05.png",
+              "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYKjZm05cuws8lQhEAmipYXD9XhF1M7WFB1v-OUJilg-so5F_bNxc9zq2cg1do7YXpSZQ3vAI3r7EvTcR85_BzV-PfN5Q=s0",
+              "sha256": "b8b38ec9b1504a246f21e934c7b2016ee23baa5415124645600a86ab19c615d5",
+              "width": 1080,
+              "height": 1920
+            }
+          ]
+        },
+        {
+          "slot": "sevenInchScreenshots",
+          "label": "7-inch tablet screenshots",
+          "evidence": "Public Play gallery and matching Android Publisher placement",
+          "assets": [
+            {
+              "position": 1,
+              "file": "google-play/en-US/sevenInchScreenshots/01.png",
+              "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbRNj17IgJVTv6CYB6-0SKpvrp4PtmpgGu4SBrIWCYVschVOd5Az6aui6awnsFUrEzVuEuOQ_3Gg1APyhlrmaKudJg1KA=s0",
+              "sha256": "d2d5cef1d27f2386e0ba251600949e9d41660e95c03ec034957234439c6c45a6",
+              "width": 1920,
+              "height": 1080
+            }
+          ]
+        },
+        {
+          "slot": "tenInchScreenshots",
+          "label": "10-inch tablet screenshots",
+          "evidence": "Public Play gallery and matching Android Publisher placement",
+          "assets": [
+            {
+              "position": 1,
+              "file": "google-play/en-US/tenInchScreenshots/01.png",
+              "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphY6J3NA3sLI3uir_H6K0Ax_EQkgIEJfHNnbLD8cSL_S005MV-AC0-pocOWfJmVxAFwlYOZfoy4fDn2XeAj9WF5XKTyfyGg=s0",
+              "sha256": "757379e9f2c8402f20e1629bf323f2431839ce3ee53968ab08f29ea8371093a8",
+              "width": 1920,
+              "height": 1080
+            }
+          ]
+        }
+      ],
+      "webGalleryOrder": [
+        {
+          "device": "Web gallery",
+          "files": [
+            "google-play/en-US/phoneScreenshots/01.png",
+            "google-play/en-US/phoneScreenshots/02.png",
+            "google-play/en-US/phoneScreenshots/03.png",
+            "google-play/en-US/phoneScreenshots/04.png",
+            "google-play/en-US/phoneScreenshots/05.png",
+            "google-play/en-US/sevenInchScreenshots/01.png",
+            "google-play/en-US/tenInchScreenshots/01.png"
+          ]
+        }
+      ],
+      "promoVideoCount": 0
+    }
+  ]
+}
